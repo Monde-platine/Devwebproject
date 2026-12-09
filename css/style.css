@@ -1,0 +1,54 @@
+:root {
+  --menu-color: rgba(1, 16, 25, 0.812);
+  --menu-couleur-principale:rgb(18, 93, 207);
+  --couleur-texte: rgb(22, 204, 240);
+  --couleur-background-article:rgb(21, 22, 22);
+}
+ .competences{display: flex;justify-content: center;}
+ .competences img {height:200px;width: auto;;margin: 10px;}
+
+
+body{background-image:url("../images/fond-portfolio.svg");background-size: cover;background-repeat: no-repeat;background-attachment: fixed;}
+header{text-align: center;background-color: var(--menu-couleur-principale);color:var(--couleur-texte);font-size: 20px;margin: 0 auto;padding: 10px;}
+
+a{color:var(--menu-couleur-principale);text-decoration: none;font-size: 40px;}
+nav{background-color: var(--menu-color);font-size: 20px;padding: 10px;margin:0px auto;}
+nav ul {margin: 0 auto;padding: 0;display: flex;}
+nav a {display: block;
+  padding: 10px;
+  text-decoration: none;
+  text-align: center;
+  font-size: 20px;
+}
+.title{font-size: 40px;margin-top: 20px;}
+nav li {flex: 1;}
+body{color: var(--couleur-texte);background-color: rgb(245, 245, 245);
+    text-align: center;margin: 0 auto;font-size: 20px;font-family: Orbitron, sans-serif;}
+table{background-color: rgb(5, 116, 153);color: black;
+    font-size: 30px;margin: 0 auto;border: 1px;}
+table,th,td{border: 1px solid black;padding: 15px;border-collapse: collapse;}
+article{background-color: var(--couleur-background-article);color: var(--couleur-texte);
+    font-size: 20px;margin: 15px;padding: 10px;border-radius: 10px;
+    }
+ul{list-style-type: none;;}
+p{font-size: 25px;max-width: 900px;margin: 0 auto;}
+article a{color: var(--menu-couleur-principale);text-decoration: none;font-size: 20px;}
+footer{background-color: rgb(0, 0, 0);
+    color: rgb(0, 229, 255);font-size: 20px;padding: 10px;margin-top: 20px;}
+
+section{color: var(--couleur-texte);
+    font-size: 25px;margin: 10px;padding: 5px;}
+
+label{font-size: 20px;margin: 10px;}
+.presentation p, section p{text-align: left;line-height: 1.6em;margin: 2px auto;max-width: 800px;padding: 10px;}
+.presentation img{height: 300px;width: auto;margin: 10px;}
+.bouton-accueil,p a{display: inline-block;
+    background-color: var(--menu-couleur-principale);color: var(--couleur-texte);
+    padding: 10px 20px;margin: 20px auto;text-decoration: none;border-radius: 5px;font-size: 20px;}
+.champ{display: flex;align-items: center;margin-bottom: 20px;}
+
+.champ label{width: 200px;margin-right: 10px;background-color: var(--menu-couleur-principale);color: var(--couleur-texte);padding: 10px;border-radius: 5px;font-size: 20px;}
+
+.champ input, .champ textarea{flex: 1;padding: 10px;border-radius: 5px;border: 1px solid var(--menu-couleur-principale);font-size: 20px;}
+.Introduction{background-color: var(--menu-color);color: var(--couleur-texte);padding: 20px;margin: 10px auto;max-width: 800px;border-radius: 10px;}
+
