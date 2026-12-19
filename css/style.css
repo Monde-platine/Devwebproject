@@ -150,3 +150,11 @@ article.card {
     color: var(--couleur-texte);
     border: none;
 }
+body.theme-clair .contact .form-control {
+    background-color: #ffffff;
+    color: #102a43;
+}
+
+body.theme-clair footer p {
+    color: #102a43;
+}
