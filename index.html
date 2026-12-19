@@ -4,38 +4,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rodney BUNGA</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body >
      <header><h1>Portfolio</h1></header>
 
-    <nav><ul>
-        
-        
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="projets.html">Projets</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul></nav>
+    <nav class="navbar navbar-expand-lg">
+  <ul class="navbar-nav">
+    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+    <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+    <li class="nav-item"><button type="button" id="bouton-theme" class="btn btn-dark">Theme</button></li>
+  </ul>
+</nav>
     <section class="Introduction">    
-   
-    <main>
-    <h1 class="title"><strong>Bienvenue sur mon portfolio</strong></h1>
+   <main>
+  <h1 class="title"><strong>Bienvenue sur mon portfolio</strong></h1>
 
-<section><h2>Présentation</h2><div class="presentation"><div class="texte">
-<p>Je m'appelle <strong>Rodney Bunga</strong> et je suis actuellement en Bachelor Intelligence Artificielle à l'ECE à Paris.</p>
-<p>J'ai choisi cette formation avec un objectif clair: devenir ingenieur en Machine Learning.
-Je souhaite évoluer dans une entrprise innovante, où la technologie est mise au service du bien-être des clients</p>
-<p>Ce qui me passionne le plus dans l'IA, 
-c'est sa capacité à rendre l'apprentissage plus accessible et interactif.
- Je l'utilise d'ailleurs au quotidien comme un outil pour progresser en programmation,
-  notamment en C, en Python, ainsi qu'en HTML et CSS.</p></div><img src="images/ia.jpg" alt="Bachelor IA"  class="img-ia">
-</div></section></section>
+  <section>
+    <h2>Présentation</h2>
+
+    <div class="row align-items-start">
+      <div class="col-md-4 text-center">
+        <img src="images/rodney.jpg" alt="Photo de Rodney Bunga" class="photo-presentation">
+      </div>
+
+      <div class="col-md-8">
+        <p>Je m'appelle <strong>Rodney Bunga</strong> et je suis actuellement en Bachelor Intelligence Artificielle à l'ECE à Paris.</p>
+        <p>J'ai choisi cette formation avec un objectif clair : devenir ingénieur en Machine Learning. Je souhaite évoluer dans une entreprise innovante, où la technologie est mise au service du bien-être des clients.</p>
+        <p>Ce qui me passionne le plus dans l'IA, c'est sa capacité à rendre l'apprentissage plus accessible et interactif. Je l'utilise d'ailleurs au quotidien comme un outil pour progresser en programmation, notamment en C, en Python, ainsi qu'en HTML et CSS.</p>
+      </div>
+    </div>
+  </section>
+    
     
 
 
     
-        <section>
-        <h3>Parcours academique</h3>
+        <section class="parcours">
+        <h2>Parcours academique</h2>
         <table>
             <tr>
                 <th>Niveau</th>
@@ -63,7 +71,7 @@ c'est sa capacité à rendre l'apprentissage plus accessible et interactif.
     <p>Cette année m'a aussi permis de devenir plus autonome car contrairement au lycée il y avait personne pour me pousser à travailler, j'ai donc dû me motiver tout seul et j'ai aussi pu apprendre à prendre du plaisir en travaillant.</p>
     
     </section>
-    <section>
+    <section class="competences-section">
         <h3>Mes compétences</h3>
         <ul class="competences">
             <li>
@@ -84,6 +92,10 @@ c'est sa capacité à rendre l'apprentissage plus accessible et interactif.
             </li>
             
         </ul>
+        <p class="text-center mt-4">
+    <a href="https://github.com/Monde-platine" class="btn btn-outline-info">Mon GitHub</a>
+</p>
+        </section>
 </main>
     <footer><p>Portfolio 2026</p></footer>
     
@@ -91,5 +103,5 @@ c'est sa capacité à rendre l'apprentissage plus accessible et interactif.
    
 
     
-   
+<script src="js/script.js"></script>   
 </body>

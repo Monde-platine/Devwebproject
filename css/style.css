@@ -3,6 +3,9 @@
   --menu-couleur-principale:rgb(18, 93, 207);
   --couleur-texte: rgb(22, 204, 240);
   --couleur-background-article:rgb(21, 22, 22);
+  --couleur-lien:rgb(0, 217, 255);
+  --couleur-background-section: rgb(255, 255, 255);
+
 }
  .competences{display: flex;justify-content: center;}
  .competences img {height:200px;width: auto;;margin: 10px;}
@@ -10,8 +13,15 @@
 
 body{background-image:url("../images/fond-portfolio.svg");background-size: cover;background-repeat: no-repeat;background-attachment: fixed;}
 header{text-align: center;background-color: var(--menu-couleur-principale);color:var(--couleur-texte);font-size: 20px;margin: 0 auto;padding: 10px;}
-
-a{color:var(--menu-couleur-principale);text-decoration: none;font-size: 40px;}
+.photo-presentation {
+    display: block;
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+a{color:var(--couleur-lien);text-decoration: none;font-size: 40px;}
 nav{background-color: var(--menu-color);font-size: 20px;padding: 10px;margin:0px auto;}
 nav ul {margin: 0 auto;padding: 0;display: flex;}
 nav a {display: block;
@@ -47,8 +57,96 @@ label{font-size: 20px;margin: 10px;}
     padding: 10px 20px;margin: 20px auto;text-decoration: none;border-radius: 5px;font-size: 20px;}
 .champ{display: flex;align-items: center;margin-bottom: 20px;}
 
-.champ label{width: 200px;margin-right: 10px;background-color: var(--menu-couleur-principale);color: var(--couleur-texte);padding: 10px;border-radius: 5px;font-size: 20px;}
+.champ label{width: 200px;margin-right: 10px;background-color: var(--menu-couleur-principale);
+    color: var(--couleur-texte);padding: 10px;border-radius: 5px;font-size: 20px;}
 
 .champ input, .champ textarea{flex: 1;padding: 10px;border-radius: 5px;border: 1px solid var(--menu-couleur-principale);font-size: 20px;}
-.Introduction{background-color: var(--menu-color);color: var(--couleur-texte);padding: 20px;margin: 10px auto;max-width: 800px;border-radius: 10px;}
+.Introduction,
+.parcours,
+.competences-section {
+  background-color: var(--menu-color);
+  color: var(--couleur-texte);
+  padding: 20px;
+  margin: 10px auto;
+  max-width: 1100px;
+  border-radius: 10px;
+}
+.competences li {
+  text-align: center;
+}
 
+.competences li p {
+  text-align: center;
+  margin-top: 12px;
+  margin-bottom: 0;
+}
+.competences img {
+  width: 100%;
+  height: 120px;display: block;object-fit: contain;
+  margin: 0 auto;padding: 0 auto;}
+  .projet-1 a, .projet-2 a, .projet-3 a {
+    background-color: var(--couleur-background-section);margin: 10px auto;padding: 10px 20px;color: var(--couleur-texte);text-decoration: none;
+    border-radius: 5px;font-size: 20px;display: inline-block;max-width: 1100px;}
+
+
+.projet-1, .projet-2, .projet-3 {
+    max-width: 1100px;
+    margin: 15px auto;
+}
+
+.competences {
+    gap: 20px;
+}
+
+footer {
+    max-width: 1100px;
+    margin: 15px auto;
+    padding: 15px;
+    background-color: var(--menu-color);
+    border-radius: 10px;
+    text-align: center;
+}
+footer p {
+    text-align: center;
+    margin: 0;
+}
+.contact {
+    max-width: 700px;
+    margin: 20px auto;
+    background-color: var(--menu-color);
+    color: var(--couleur-texte);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.contact .form-control {
+    background-color: rgba(1, 16, 25, 0.72);
+    color: var(--couleur-texte);
+    border: 1px solid rgba(22, 204, 240, 0.35);
+}
+body.theme-clair {
+    background-image: none;
+    background-color: #eef4fb;
+    color: #102a43;
+    --menu-color: #ffffff;
+    --couleur-texte: #102a43;
+    --couleur-background-article: #ffffff;
+    --couleur-lien: #0b5ed7;
+}
+.navbar-nav {
+    width: 100%;
+    justify-content: space-around;
+}
+
+nav .nav-link {
+    color: var(--couleur-texte);
+}
+
+nav .nav-link:hover {
+    color: white;
+}
+article.card {
+    background-color: var(--couleur-background-article);
+    color: var(--couleur-texte);
+    border: none;
+}

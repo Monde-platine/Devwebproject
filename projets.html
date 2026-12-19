@@ -4,53 +4,60 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rodney BUNGA</title>
-    <link href="style.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 
 </head>
 <body style ="background-color: rgb(32, 32, 32);">
     
     <header><h1>Portfolio</h1></header>
-    <nav><ul>
-        
-        
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="projets.html">Projets</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul></nav>
+
+    <nav class="navbar navbar-expand-lg">
+  <ul class="navbar-nav">
+    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+    <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+    <li class="nav-item"><button type="button" id="bouton-theme" class="btn btn-dark">Theme</button></li>
+  </ul>
+</nav>
+
     <main>
-        <h1>Mes projets</h1>
-    <section><article>
-        <h3>Projet 1</h3>
-        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-            Laborum quia tenetur sequi itaque odio at quae, praesentium, 
-            rerum culpa, animi maxime minima officiis doloremque exercitationem quis.
-             Nisi laudantium tempora sint?</p>
-             <a href="">Voir le projet</a>
-    </article>
-<article>
-        <h3>Projet 2</h3>
-        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-            Laborum quia tenetur sequi itaque odio at quae, praesentium, 
-            rerum culpa, animi maxime minima officiis doloremque exercitationem quis.
-             Nisi laudantium tempora sint?</p>
-             <a href="">Voir le projet</a>
-    </article>
-<article>
-        <h3>Projet 3</h3>
-        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-            Laborum quia tenetur sequi itaque odio at quae, praesentium, 
-            rerum culpa, animi maxime minima officiis doloremque exercitationem quis.
-             Nisi laudantium tempora sint?</p>
-             <a href="">Voir le projet</a>
-    </article></section>
-    <br>
-    <a href="index.html" class="bouton-accueil">Retour à l'accueil</a>
-    
+  <h1><strong>Mes projets</strong></h1>
+
+  <article class="card projet-1">
+    <h2>Projet final GitHub, Linux et Docker</h2>
+    <p>Il s'agit d'un musée déployé avec Docker, en équipe avec Noah Muller et Christian Tanier :
+     issues, branches, pull requests, reviews, scripts Bash de déploiement et de statistiques.</p>
+     <p>Technologies : GitHub, Linux, Docker, HTML, CSS</p>
+    <a href="https://github.com/NRC-projectIA/projet-final" class="btn btn-outline-info" target="_blank">Voir le projet</a>
+  </article>
+
+  <article class="card projet-2">
+    <h2>Morpion en C</h2>
+    <p>Jeu du morpion en langage C, en cours de réalisation : grille, tour par tour, détection de victoire et d'égalité.</p>
+    <p>En cours</p>
+    <p>Technologies : langage C</p>
+    <a href="https://github.com/Monde-platine/morpion_langage_c.git" class="btn btn-outline-info" target="_blank">Voir le projet</a>
+  </article>
+
+  <article class="card projet-3">
+    <h2>Portfolio Bootstrap</h2>
+    <p>Portfolio personnel en HTML, CSS et Bootstrap : présentation, parcours, compétences, projets et formulaire de contact, avec un design sombre bleu et cyan.</p>
+    <p>Technologies : HTML, CSS, Bootstrap, JavaScript</p>
+    <a href="index.html" class="btn btn-outline-info">Voir l'accueil</a>
+  </article>
+  <p class="text-center mt-4">
+    <a href="https://github.com/Monde-platine" class="btn btn-outline-info">Mon GitHub</a>
+</p>
 </main>
+   
+    
+
 <footer><p>Portfolio 2026</p>
 </footer>
     
-
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script> 
 </body>
 
 </html>
